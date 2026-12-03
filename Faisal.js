@@ -14,6 +14,7 @@ const readings = [
   { name: "Peace Lily", moisture: 25 },
   { name: "Spider Plant", moisture: 40 },
   { name: "Aloe Vera", moisture: 30 },
+  { name: "Sampaguita", moisture: 50 },
 ];
 
 
