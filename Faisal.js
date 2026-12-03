@@ -17,7 +17,8 @@ const readings = [
   { name: "Sampaguita", moisture: 50 },
 ];
 
-
+// Plants below 30 need water.
+// Exactly 30 does not need water because the condition is less than 30
 function needsWater(list) {
   return list.filter((p) => p.moisture < 30);
 }
